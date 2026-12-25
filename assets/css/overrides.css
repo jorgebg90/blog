@@ -158,7 +158,8 @@ a:visited { color: var(--accent); }
 }
 @media (min-width: 48em) {
   .card-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .card-list .card--featured { grid-column: 1 / -1; }
+  .card-list .card--featured,
+  .card-list .card:last-child:nth-child(even) { grid-column: 1 / -1; }
 }
 .card {
   position: relative;
@@ -201,7 +202,11 @@ a:visited { color: var(--accent); }
 .posts-index .page-title { margin-top: var(--space-3); }
 
 /* ---- Post / Page ---- */
-.layout--post .page__inner-wrap,
+.layout--post #main:not(:has(> .sidebar)) .page__inner-wrap {
+  max-width: 70ch;
+  margin-left: auto;
+  margin-right: auto;
+}
 .layout--post .page__content { max-width: 70ch; }
 .page__title { font-size: clamp(1.75rem, 5vw, 2.5rem); overflow-wrap: anywhere; }
 .page__content { color: var(--text); line-height: 1.7; }
@@ -296,7 +301,6 @@ table, th, td { border-color: var(--border); }
   #main:has(> .sidebar) { display: grid; grid-template-columns: 260px minmax(0, 1fr); column-gap: var(--space-4); align-items: start; }
   #main:has(> .sidebar) > .sidebar { grid-column: 1; }
   #main:has(> .sidebar) > .page { grid-column: 2; }
-}
 }
 .sidebar img { width: 140px; height: 140px; max-width: 100%; object-fit: cover; border-radius: 50%; padding: 0; }
 .sidebar h1, .sidebar h2, .sidebar h3, .sidebar .author__name { color: var(--text); font-weight: 800; }

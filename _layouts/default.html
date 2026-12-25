@@ -16,9 +16,13 @@
     <!-- Translation feedback banner — shown by language-session.js when no equivalent page exists -->
     {% include translation-feedback.html %}
 
-    <div id="main" role="main">
+    {% if page.layout == 'post' or page.layout == 'single' %}
       {{ content }}
-    </div>
+    {% else %}
+      <div id="main" role="main">
+        {{ content }}
+      </div>
+    {% endif %}
 
     <div id="footer" class="page__footer">
       <footer>
