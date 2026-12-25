@@ -1,13 +1,12 @@
 ---
 layout: post
 title: "Spec Driven Development (SDD) and Organic Driven Development (ODD): Two Ways to Move Forward"
-date: 2026-12-25 12:00:00 +0100
+date: 2026-12-25 00:00:00 +0100
 categories: software-development methodology
 lang: en
 translation_key: spec-driven-vs-organic-driven-development
 translated_url: /es/software-development/methodology/2026/12/25/desarrollo-guiado-por-especificaciones-y-organico.html
 permalink: /software-development/methodology/2026/12/25/spec-driven-development-vs-organic-driven-development.html
-published: false
 ---
 
 ![Illustration comparing SDD and ODD: a technical blueprint gives way to organic branches, with the words “SDD vs ODD”.]({{ '/assets/images/posts/sdd-vs-odd-banner.png' | relative_url }})
@@ -62,7 +61,7 @@ The quadrant helps frame the discussion, but it does not provide an automatic an
 
 The quadrant brings these factors together:
 
-![Decision matrix for SDD and ODD based on requirements uncertainty and the cost of mistakes or late changes; includes hybrid and lightweight-iteration options.]({{ '/assets/images/posts/sdd-vs-odd-plot.png' | relative_url }})
+![Decision matrix for SDD and ODD based on requirements uncertainty and the cost of mistakes or late changes; includes hybrid and lightweight-iteration options.]({{ '/assets/images/posts/sdd-vs-odd-plot-en.png' | relative_url }})
 
 ## Frameworks for both approaches
 
