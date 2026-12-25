@@ -4,19 +4,15 @@
 {%- assign ui_text_data = site.data['ui-text'] | default: empty -%}
 {%- assign ui_text_active = ui_text_data[site_lang] | default: empty -%}
 {%- assign ui_text_en = ui_text_data.en | default: empty -%}
-{%- assign site_title_url = '/' -%}
-{%- if site_lang == 'es' -%}
-  {%- assign site_title_url = '/es/' -%}
-{%- endif -%}
 
 <div class="masthead">
   <div class="masthead__inner-wrap">
     <div class="masthead__menu">
       <nav id="site-nav" class="greedy-nav" aria-label="Primary navigation">
         {% unless logo_path == empty %}
-          <a class="site-logo" href="{{ site_title_url | relative_url }}"><img src="{{ logo_path | relative_url }}" alt="{{ site.masthead_title | default: site.title }}"></a>
+          <a class="site-logo" href="{{ site.landing_url | escape }}"><img src="{{ logo_path | relative_url }}" alt="{{ site.masthead_title | default: site.title }}"></a>
         {% endunless %}
-        <a class="site-title" href="{{ site_title_url | relative_url }}">
+        <a class="site-title" href="{{ site.landing_url | escape }}">
           {{ site.masthead_title | default: site.title | escape_once | strip }}
           {% if site.subtitle %}<span class="site-subtitle">{{ site.subtitle | escape_once | strip }}</span>{% endif %}
         </a>
