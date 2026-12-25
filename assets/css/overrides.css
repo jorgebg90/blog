@@ -17,18 +17,6 @@
   --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #0b1426;
-    --surface: #111d35;
-    --card: #111d35;
-    --text: #e8eefb;
-    --muted: #a8b6d3;
-    --accent: #7aa7ff;
-    --border: #243455;
-  }
-}
-
 /* ---- Base ---- */
 html { background: var(--bg); }
 

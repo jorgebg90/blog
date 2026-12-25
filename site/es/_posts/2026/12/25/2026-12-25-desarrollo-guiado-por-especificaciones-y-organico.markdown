@@ -1,13 +1,12 @@
 ---
 layout: post
 title: "Spec Driven Development (SDD) y Organic Driven Development (ODD): dos formas de avanzar"
-date: 2026-12-25 12:00:00 +0100
+date: 2026-12-25 00:00:00 +0100
 categories: software-development methodology
 lang: es
 translation_key: spec-driven-vs-organic-driven-development
 translated_url: /software-development/methodology/2026/12/25/spec-driven-development-vs-organic-driven-development.html
 permalink: /es/software-development/methodology/2026/12/25/desarrollo-guiado-por-especificaciones-y-organico.html
-published: false
 ---
 
 ![Ilustración comparativa de SDD y ODD: un plano técnico se transforma en ramas orgánicas, con el texto «SDD vs ODD».]({{ '/assets/images/posts/sdd-vs-odd-banner.png' | relative_url }})
