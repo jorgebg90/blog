@@ -224,6 +224,7 @@ blockquote { border-left: 4px solid var(--accent); color: var(--muted); }
 code, pre, tt { border-radius: 8px; }
 pre { background: var(--surface); border: 1px solid var(--border); padding: var(--space-2); }
 table, th, td { border-color: var(--border); }
+.page__content thead { background-color: var(--surface); color: var(--text); }
 .toc, .pagination a, .pagination__item a { border-color: var(--border); background: var(--surface); color: var(--text); }
 .page__meta, .page__share { color: var(--muted); }
 
